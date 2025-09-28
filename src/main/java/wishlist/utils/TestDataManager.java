@@ -11,7 +11,7 @@ import java.util.Properties;
 public class TestDataManager {
     private static final String TEST_DATA_FILE = "testdata.properties";
     private static final String CONFIG_FILE = "config.properties";
-    private static Properties properties = new Properties();
+    private static final Properties properties = new Properties();
 
     static {
         loadProperties();

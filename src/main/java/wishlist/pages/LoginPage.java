@@ -14,7 +14,6 @@ import java.time.Duration;
  * Page Object для страницы авторизации.
  */
 public class LoginPage {
-    private final WebDriver driver;
     private final WebDriverWait wait;
     private static final Logger logger = LogManager.getLogger(LoginPage.class);
 
@@ -31,7 +30,6 @@ public class LoginPage {
     private WebElement pageTitle;
 
     public LoginPage(WebDriver driver) {
-        this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
         PageFactory.initElements(driver, this);
 

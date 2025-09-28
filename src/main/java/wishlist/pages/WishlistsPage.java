@@ -33,9 +33,6 @@ public class WishlistsPage {
     @FindBy(css = ".g-4.row .card .card-title")
     private List<WebElement> wishlistTitles;
 
-    @FindBy(css = ".g-4.row .card .btn-danger")
-    private List<WebElement> deleteButtons;
-
     @FindBy(css = ".g-4.row")
     private WebElement wishlistsContainer;
 
@@ -100,13 +97,6 @@ public class WishlistsPage {
             logger.warn("Список с именем '{}' не появился в течение {} секунд", wishlistName, timeoutSeconds);
             return false;
         }
-    }
-
-    public void printPageStructure() {
-        logger.info("Заголовок страницы: {}", getPageTitle());
-        logger.info("Количество карточек списков: {}", getWishlistsCount());
-        logger.info("Заголовки списков: {}", getWishlistTitles());
-        logger.info("Видимость контейнера списков: {}", wishlistsContainer.isDisplayed());
     }
 
     public boolean openWishlist(String wishlistName) {

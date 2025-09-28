@@ -16,13 +16,13 @@ import java.util.List;
  */
 public class WishlistDetailsPage {
 
-    private WebDriver driver;
-    private Wait<WebDriver> wait;
+     WebDriver driver;
+     Wait<WebDriver> wait;
 
     // Селекторы
-    private By errorLocator = By.cssSelector(".container .alert-danger");
-    private By giftCardTitle = By.cssSelector(".card-title");
-    private By addGiftButton = By.xpath("//button[contains(@class,'btn-primary') and text()='Добавить подарок']");
+    By errorLocator = By.cssSelector(".container .alert-danger");
+     By giftCardTitle = By.cssSelector(".card-title");
+     By addGiftButton = By.xpath("//button[contains(@class,'btn-primary') and text()='Добавить подарок']");
 
     public WishlistDetailsPage(WebDriver driver) {
         this.driver = driver;
